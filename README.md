@@ -12,7 +12,7 @@
 
 CS Student trying to learn new things while also building stuff that I like
 
-🌱 &nbsp;I'm currently learning **Data Analytics**  
+🌱 &nbsp;I'm currently learning **AI**  
 💬 &nbsp;Ask me about **React, Node.js, MongoDB, Python,SQL**  
 😄 &nbsp;Pronouns: **He/Him**  
 ⚡ &nbsp;Fun fact: **I once coded an Image generation GAN tool but forgot to push now it's lost**
